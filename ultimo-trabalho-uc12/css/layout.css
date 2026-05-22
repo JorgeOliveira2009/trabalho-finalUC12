@@ -1,0 +1,315 @@
+/*
+========================================
+LAYOUT.CSS
+========================================
+
+Aqui fica a estrutura principal do site.
+
+Tipo:
+- header
+- navbar
+- topbar
+- hero/fund
+- containers
+- alinhamentos grandes
+
+Basicamente o esqueleto da página.
+*/
+
+/* fundo */
+
+.fundo{
+
+    /* altura total da tela */
+    height: 100vh;
+
+    /*
+    background com imagem + overlay escuro
+    */
+    background:
+    linear-gradient(rgba(0,0,0,.3), rgba(0,0,0,.3)),
+    url("https://wanderland.qodeinteractive.com/wp-content/uploads/2019/11/h1-rev-slide1-bckg.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    position: relative;
+}
+
+.fundo img{
+position: absolute;
+bottom: 0;
+
+}
+
+/* TOPBAR */
+
+.topbar{
+
+    height: 35px;
+
+    display: flex;
+
+    /*
+    joga elementos pros lados
+    */
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 0 40px;
+
+    border-bottom: 1px solid rgba(255,255,255,.3);
+
+    position: absolute;
+
+    width: 100%;
+
+    z-index: 10;
+}
+
+/*
+top-info = infos da esquerda
+socials = redes sociais
+*/
+
+.top-info,
+.socials{
+
+    display: flex;
+
+    gap: 15px;
+
+    align-items: center;
+}
+
+.top-info span,
+.socials span{
+
+    color: white;
+
+    font-size: 12px;
+}
+
+/* HEADER */
+
+header{
+
+    height: 90px;
+
+    width: 100%;
+
+    position: absolute;
+
+    top: 35px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 0 40px;
+
+    border-bottom: 1px solid rgba(255,255,255,.3);
+
+    z-index: 10;
+}
+
+/* NAVBAR CENTRAL */
+
+.center-nav{
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 30px;
+}
+
+/*
+estilo geral dos links
+*/
+
+.center-nav a,
+.logo-small,
+.right-nav a{
+
+    color: white;
+
+    font-size: 13px;
+
+    font-weight: bold;
+
+    text-transform: uppercase;
+}
+
+/* TEXTO DO FUNDO */
+
+.fundo-content{
+
+    height: 100vh;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    color: white;
+}
+
+@media(max-width: 900px){
+
+    header{
+
+        flex-direction: column;
+
+        justify-content: center;
+
+        gap: 20px;
+
+        height: auto;
+
+        padding: 20px;
+    }
+
+    /* menu central */
+
+    .center-nav{
+
+        display: flex;
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+
+        gap: 15px;
+    }
+
+    /* links */
+
+    .center-nav a{
+
+        font-size: 12px;
+    }
+
+    /* logo */
+
+    .logo{
+
+        width: 100%;
+
+        order: -1;
+    }
+
+    .logo img{
+
+        width: 100px;
+
+        margin: 0 auto;
+    }
+
+    /* left nav */
+
+    .left-nav{
+
+        width: 100%;
+
+        display: flex;
+
+        justify-content: center;
+    }
+
+    /* search */
+
+    .right-nav{
+
+        width: 100%;
+
+        display: flex;
+
+        justify-content: center;
+    }
+
+    /* hero */
+
+    .fundo-content{
+
+        padding-top: 120px;
+    }
+
+}
+
+/* HEADER RESPONSIVO */
+
+@media(max-width: 900px){
+
+    /* TOPBAR */
+
+    .topbar{
+        padding: 0 20px;
+    }
+
+    .top-info{
+        gap: 10px;
+    }
+
+    .top-info span{
+        font-size: 10px;
+    }
+
+    .socials span{
+        display: none;
+    }
+
+    /* HEADER */
+
+    header{
+
+        flex-direction: column;
+
+        height: auto;
+
+        gap: 20px;
+
+        padding: 20px;
+    }
+
+    /* MENU */
+
+    .center-nav{
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+
+        gap: 15px;
+    }
+
+    .center-nav a{
+        font-size: 12px;
+    }
+
+    /* LOGO */
+
+    .logo img{
+        width: 100px;
+    }
+
+    /* HERO */
+
+    .fundo-content{
+        padding: 20px;
+        text-align: center;
+    }
+
+    .fundo-content p{
+        font-size: 16px;
+    }
+
+}

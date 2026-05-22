@@ -1,0 +1,40 @@
+/*
+========================================
+MAIN.CSS
+========================================
+
+Esse arquivo é tipo o cérebro do CSS.
+
+Ele importa todos os outros arquivos.
+
+*/
+
+@import url("reset.css");
+
+/*
+primeiro reseta tudo
+*/
+
+@import url("base.css");
+
+/*
+depois estilos globais
+*/
+
+@import url("layout.css");
+
+/*
+estrutura principal
+*/
+
+@import url("components.css");
+
+/*
+componentes reutilizáveis
+*/
+
+@import url("home.css");
+
+/*
+estilos exclusivos da home
+*/

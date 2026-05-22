@@ -1,0 +1,231 @@
+/*
+========================================
+COMPONENTS.CSS
+========================================
+
+Aqui ficam componentes reutilizáveis.
+
+Tipo:
+- botões
+- cards
+- logo
+- menus ativos
+- pequenos blocos
+- dropdown
+
+Tudo que pode reutilizar depois.
+*/
+
+/* LOGO */
+
+.logo{
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+}
+
+.logo img{
+
+    /* tamanho da logo */
+    width: 140px;
+}
+
+/* MENU ATIVO */
+
+.active{
+
+    background: white;
+
+    color: #6f8d67 !important;
+
+    padding: 6px 14px;
+
+    border-radius: 4px;
+}
+
+/* REDES SOCIAIS */
+
+.socials img{
+
+    width: 14px;
+
+    /*
+    deixa ícones brancos
+    */
+    filter: invert(1);
+}
+
+/* SEARCH */
+
+.right-nav{
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+}
+
+.right-nav img{
+
+    width: 16px;
+
+    filter: invert(1);
+}
+
+/* CARDS */
+
+.tips-card{
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 30px;
+}
+
+/*
+inverte ordem do card
+*/
+
+.reverse{
+    flex-direction: row-reverse;
+}
+
+/* CONTEÚDO DOS CARDS */
+
+.tips-content{
+
+    background: white;
+
+    padding: 20px;
+
+    border-radius: 10px;
+}
+
+/*
+========================================
+DROPDOWN
+========================================
+
+menu que aparece quando
+passa mouse em cima
+*/
+
+.dropdown{
+    position: relative;
+}
+
+/* menu escondido */
+
+.dropdown-menu{
+
+    position: absolute;
+
+    top: 35px;
+    left: 0;
+
+    background: white;
+
+    min-width: 160px;
+
+    border-radius: 6px;
+
+    padding: 10px 0;
+
+    opacity: 0;
+
+    visibility: hidden;
+
+    transition: .3s;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,.15);
+}
+
+/* links do dropdown */
+
+.dropdown-menu a{
+
+    display: block;
+
+    padding: 10px 20px;
+
+    color: black !important;
+
+    font-size: 13px;
+
+    transition: .3s;
+}
+
+/* hover nos links */
+
+.dropdown-menu a:hover{
+
+    background: #f2f2f2;
+
+    color: #6f8d67 !important;
+}
+
+/* aparece menu */
+
+.dropdown:hover .dropdown-menu{
+
+    opacity: 1;
+
+    visibility: visible;
+
+    top: 45px;
+}
+
+
+.search-box{
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* input */
+
+.search-box input{
+
+    position: absolute;
+
+    top: 35px;
+    right: 0;
+
+    width: 220px;
+
+    padding: 12px;
+
+    border: none;
+
+    border-radius: 6px;
+
+    outline: none;
+
+    background: white;
+
+    opacity: 0;
+
+    visibility: hidden;
+
+    transition: .3s;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,.15);
+}
+
+/* aparece */
+
+.search-box:hover input{
+
+    opacity: 1;
+
+    visibility: visible;
+
+    top: 45px;
+}

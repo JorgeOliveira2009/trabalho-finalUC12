@@ -1,0 +1,28 @@
+/*
+========================================
+RESET.CSS
+========================================
+
+Esse arquivo serve pra resetar os estilos
+padrões do navegador.
+
+Cada navegador coloca margem, padding
+e várias configs diferentes sozinho.
+
+Então aqui a gente zera tudo pra começar
+o projeto do zero e evitar bugs visuais.
+*/
+
+*{
+    /* remove margens automáticas */
+    margin: 0;
+
+    /* remove espaçamentos automáticos */
+    padding: 0;
+
+    /*
+    faz width e height funcionarem
+    de forma mais fácil
+    */
+    box-sizing: border-box;
+}

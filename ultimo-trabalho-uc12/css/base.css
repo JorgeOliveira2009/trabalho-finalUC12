@@ -1,0 +1,43 @@
+/*
+========================================
+BASE.CSS
+========================================
+
+Aqui ficam os estilos globais do site.
+
+Tipo:
+- fonte padrão
+- links
+- imagens
+- configs gerais do body
+
+Tudo que vai existir no site inteiro.
+*/
+
+body{
+
+    /* fonte principal do projeto */
+    font-family: Arial, sans-serif;
+
+    /* impede scroll lateral feio */
+    overflow-x: hidden;
+}
+
+a{
+
+    /* remove sublinhado dos links */
+    text-decoration: none;
+}
+
+img{
+
+    /*
+    impede imagens gigantes quebrando layout
+    */
+    max-width: 100%;
+
+    /*
+    evita espaços estranhos nas imagens
+    */
+    display: block;
+}
